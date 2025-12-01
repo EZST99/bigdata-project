@@ -1,0 +1,27 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Docker logs
+*.log
+
+# Environment variables / API keys
+*.env
+*.key
+*.token
+
+# Large data files (don’t upload raw datasets)
+data/*.csv
+
+# VS Code settings
+.vscode/
+
+# Do not ignore notebooks folder
+!notebooks/
+
+# Ignore raw outputs
+*/.DS_Store
+.DS_Store
